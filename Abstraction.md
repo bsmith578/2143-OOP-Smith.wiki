@@ -4,5 +4,42 @@
 
 ## Code Example
 
--
-"https://github.com/bsmith578/2143-OOP-Smith/blob/main/Assignments/OOP_Primer/examples/Ex.txt"
+- `#include <iostream>
+
+using namespace std;
+
+class Math
+ {
+    private:
+      int a, b, total;
+    public:
+      void Add(int a, int b)
+      {
+        total = a + b;
+      }
+
+      void Sub(int a, int b)
+      {
+        total = a - b;
+      }
+
+      int getTotal()
+      {
+        return total;
+      }
+ };
+
+int main()
+{
+  int x, y;
+  
+  cin >> x >> y;
+
+  Math doMath;
+
+  doMath.Add(x, y);
+  cout << "Total: " << doMath.getTotal() << endl;
+
+  doMath.Sub(x, y);
+  cout << "Total: " << doMath.getTotal() << endl;
+}`
