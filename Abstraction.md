@@ -10,25 +10,25 @@
 using namespace std;
 
 class Math
- {
-    private:
-      int a, b, total;
-    public:
-      void Add(int a, int b)
-      {
-        total = a + b;
-      }
+{
+  private:
+    int a, b, total;
+  public:
+    void Add(int a, int b)
+    {
+      total = a + b;
+    }
 
-      void Sub(int a, int b)
-      {
-        total = a - b;
-      }
+    void Sub(int a, int b)
+    {
+      total = a - b;
+    }
 
-      int getTotal()
-      {
-        return total;
-      }
- };
+    int getTotal()
+    {
+      return total;
+    }
+};
 
 int main()
 {
