@@ -5,28 +5,28 @@
 ## Code Example
 
 class Math
- {
+ \{
     private:
       int a, b, total;
     public:
       void Add(int a, int b)
-      {
+      \{
         total = a + b;
-      }
+      \}
 
       void Sub(int a, int b)
-      {
+      \{
         total = a - b;
-      }
+      \}
 
       int getTotal()
-      {
+      \{
         return total;
-      }
- };
+      \}
+ \};
 
 int main()
-{
+\{
   int x, y;
   
   cin >> x >> y;
@@ -38,4 +38,4 @@ int main()
 
   doMath.Sub(x, y);
   cout << "Total: " << doMath.getTotal() << endl;
-}
+\}
