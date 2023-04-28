@@ -4,7 +4,7 @@
 
 ## Code Example
 
--class Math
+class Math
  {
     private:
       int a, b, total;
