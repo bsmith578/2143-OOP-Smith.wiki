@@ -4,7 +4,8 @@
 
 ## Code Example
 
-`#include <iostream>
+```
+#include <iostream>
 
 using namespace std;
 
@@ -42,4 +43,5 @@ int main()
 
   doMath.Sub(x, y);
   cout << "Total: " << doMath.getTotal() << endl;
-}`
+}
+```
