@@ -9,10 +9,10 @@
 
 using namespace std;
 
-class Math
+class Car
 {
   private:
-    int total;
+    string make;
 
   public:
     Math(int x = 0)
