@@ -38,9 +38,11 @@ int main()
 {
   Vehicle F("Ford", "F-100", "green", 1969);
   cout << F.getVIN() << endl;
+        //output would be 1
 
   Vehicle C("Chevy", "Cruze", "white", 2011);
   cout << C.getVIN() << endl;
+        //output would be 2
 }
 ```
 
