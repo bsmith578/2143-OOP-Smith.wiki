@@ -9,41 +9,25 @@
 
 using namespace std;
 
-class Car
+class Vehicle
 {
   private:
-    string make;
+    string make, model, color;
+    int year;
 
   public:
-    Math(int x = 0)
+    Vehicle(string mk, string ml, string c, int y)
     {
-      total = x;
-    }
-
-    void Add(int a, int b)
-    {
-      total = a + b;
-    }
-
-    void Sub(int a, int b)
-    {
-      total = a - b;
-    }
-
-    int getTotal()
-    {
-      return total;
+      make = mk;
+      model = ml;
+      color = c;
+      year = y;
     }
 };
 
+
 int main()
 {
-  Math doMath;
-
-  doMath.Add(10, 20);
-  cout << "Total: " << doMath.getTotal() << endl;
-
-  doMath.Sub(50, 35);
-  cout << "Total: " << doMath.getTotal() << endl;
+  Vehicle F("Ford", "F-100", "green", 1969);
 }
 ```
