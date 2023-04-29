@@ -7,6 +7,7 @@
 
 using namespace std;
 
+```
 class Vehicle
 {
   private:
@@ -41,3 +42,4 @@ int main()
   Vehicle C("Chevy", "Cruze", "white", 2011);
   cout << C.getVIN() << endl;
 }
+```
