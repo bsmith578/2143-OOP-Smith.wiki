@@ -43,3 +43,5 @@ int main()
   cout << C.getVIN() << endl;
 }
 ```
+
+- In this code block, in private, we have the class variable `static int VIN` that is initialized to 0 under the Vehicle class definition. Each object made using the Vehicle class has access to VIN and each object has a new VIN because it is incremented with each new instantiation of the class.
