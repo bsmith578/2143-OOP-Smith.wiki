@@ -2,7 +2,9 @@
 
 - Attributes and properties are items used to describe an object created from a class.
 
-- <u>Properties</u>: A property is a basic characteristic of an object. In the example below, a basic vehicle will have a make, model, color, and year. These values are not defined because they differ with each type of vehicle.
+- <u>**Properties**</u>: A property is a basic characteristic of an object. In the example below, a basic vehicle will have a make, model, color, and year. These values are not defined because they differ with each type of vehicle.
+
+- <u>**Attributes**</u>: An attribute is a specific characteristic of an object. In the example below, we create an instance of a car and give make, model, color, and year specific values. This creates a new object that is distinguishable from others that could be created.
 
 ## Code Example
 
