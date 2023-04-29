@@ -1,5 +1,5 @@
 # Definition
-- A class is a user defined data structure that contains data members and methods that are used to create objects. Classes can help to reduce the amount of code needed in a program by increasing code reuse. A class usually contains different variables and 
+- A class is a user defined data structure that contains data members and methods that are used to create objects. Classes can help to reduce the amount of code needed in a program by increasing code reuse. A class usually contains different variables, constructors, and methods which are used to manipulate the variables to get correct output from the object that the user wants.
 
 # Code Example
 
@@ -46,3 +46,5 @@ int main()
   cout << "Total: " << doMath.getTotal() << endl;
 }
 ```
+
+- In this code block we have created a class `Math`. Within the class there is a constructor also called `Math` that creates an instance of the object and initializes the `total` variable to 0. It also contains a method `Add` which takes two integer values as parameters, adds the two numbers, and places the value in `total`. 
