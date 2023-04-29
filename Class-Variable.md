@@ -1,5 +1,5 @@
 ## Definition
-- 
+- A class variable, also called a static member variable, is a variable that is shared with each object in a class rather than each object having its own instance of the variable. 
 
 ## Code Example
 
@@ -11,7 +11,7 @@ using namespace std;
 class Math
 {
   private:
-    int total;
+    static int total;
 
   public:
     Math(int x = 0)
