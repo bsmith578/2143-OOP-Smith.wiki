@@ -1,6 +1,6 @@
 ## Definition
 
-- Abstraction is the hiding of data and methods of a program while only providing what is essential for the user to properly operate the program. This is mostly done through the use of classes using access specifiers: [Public, Private, and Protected](https://github.com/bsmith578/2143-OOP-Smith/wiki/Public,-Private,-Protected).
+- Abstraction is the hiding of data and methods of a program while only providing what is essential for the user to properly operate the program. This is most commonly done through the use of classes and access specifiers: [Public, Private, and Protected](https://github.com/bsmith578/2143-OOP-Smith/wiki/Public,-Private,-Protected).
 
 ## Code Example
 
@@ -47,3 +47,5 @@ int main()
   cout << "Total: " << doMath.getTotal() << endl;
 }
 ```
+
+- In this example we have a class called Math that does simple mathematical operations Add and Subtract. The class contains the private variable 'total', a 'constructor', and 'methods' to add numbers, subtract numbers, and return the total. The user does not need to know how the data and methods are handled within the class, they just need to know how to call the class and methods in main to use the program. This is where abstraction comes from. The user is provided how to call the methods without needing to know how the methods work in the background.
