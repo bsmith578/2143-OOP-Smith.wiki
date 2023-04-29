@@ -13,6 +13,7 @@ class Math
 {
   private:
     int a, b, total;
+
   public:
     void Add(int a, int b)
     {
