@@ -41,9 +41,11 @@ int main()
 
   doMath.Add(10, 20);
   cout << "Total: " << doMath.getTotal() << endl;
+        //output would be "Total: 30"
 
   doMath.Sub(50, 35);
   cout << "Total: " << doMath.getTotal() << endl;
+        //output would be "Total: 15"
 }
 ```
 
