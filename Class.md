@@ -1,5 +1,5 @@
 # Definition
-- A class is a user defined data structure that contains data members and methods that are used to create objects. Classes can help to reduce the amount of code needed in a program by increasing code reuse. A class
+- A class is a user defined data structure that contains data members and methods that are used to create objects. Classes can help to reduce the amount of code needed in a program by increasing code reuse. A class usually contains different 
 
 # Code Example
 
