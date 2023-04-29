@@ -12,9 +12,14 @@ using namespace std;
 class Math
 {
   private:
-    int a, b, total;
+    int total;
 
   public:
+    Math(int x = 0)
+    {
+      total = x;
+    }
+
     void Add(int a, int b)
     {
       total = a + b;
@@ -33,16 +38,12 @@ class Math
 
 int main()
 {
-  int x, y;
-  
-  cin >> x >> y;
-
   Math doMath;
 
-  doMath.Add(x, y);
+  doMath.Add(10, 20);
   cout << "Total: " << doMath.getTotal() << endl;
 
-  doMath.Sub(x, y);
+  doMath.Sub(50, 35);
   cout << "Total: " << doMath.getTotal() << endl;
 }
 ```
