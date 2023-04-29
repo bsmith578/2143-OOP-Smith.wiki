@@ -47,4 +47,4 @@ int main()
 }
 ```
 
-- In this code block we have created a class `Math`. Within the class there is a constructor also called `Math` that creates an instance of the object and initializes the `total` variable to 0. It also contains a method `Add` which takes two integer values as parameters, adds the two numbers, and places the value in `total`. 
+- In this code block we have created a class `Math`. Within the class there is a constructor also called `Math` that creates an instance of the object and initializes the `total` variable to 0. It also contains a method `Add` which takes two integer values as parameters, adds the two numbers, and places the value in `total`; a method `Sub` that takes two integer values as parameters, subtracts the numbers, and places the value in `total`; and also a method `getTotal` which returns the value of one the other methods.
