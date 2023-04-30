@@ -1,5 +1,5 @@
 ## Definition
-- 
+- An object is a defined instance of a class that is in memory and has state.
 
 ## Code Example
 
@@ -36,3 +36,5 @@ int main()
   Vehicle C("Chevy", "Cruze", "white", 2011);
 }
 ```
+
+- In this code block we have a class `Vehicle` that is used to make an instance of a vehicle with different properties. In main we declare two `Vehicle` objects `F` and `C`. These objects now have state, meaning that we declare the values for each of their variables, and the objects will remain in memory with the given values until the program is terminated.
