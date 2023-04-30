@@ -37,4 +37,4 @@ int main()
 }
 ```
 
-- In this code we have created `Instance Variables` named `F` and `C`. These are objects created using the `Vehicle` class
+- In this code we have created `Instance Variables` named `F` and `C`. These are objects created using the `Vehicle` class that now have state and can be used within the program for whatever functionality is needed.
