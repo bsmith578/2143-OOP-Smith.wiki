@@ -8,41 +8,36 @@
 
 using namespace std;
 
-class Math
+class Vehicle
 {
   private:
-    int total;
+    static int VIN;
+    string make, model, color;
+    int year;
 
   public:
-    Math(int x = 0)
+    Vehicle(string mk, string ml, string c, int y)
     {
-      total = x;
+      make = mk;
+      model = ml;
+      color = c;
+      year = y;
+      VIN +=1;
     }
 
-    void Add(int a, int b)
+    int getVIN()
     {
-      total = a + b;
-    }
-
-    void Sub(int a, int b)
-    {
-      total = a - b;
-    }
-
-    int getTotal()
-    {
-      return total;
+      return VIN;
     }
 };
 
+int Vehicle::VIN = 0;
+
+
 int main()
 {
-  Math doMath;
+  Vehicle F("Ford", "F-100", "green", 1969);
 
-  doMath.Add(10, 20);
-  cout << "Total: " << doMath.getTotal() << endl;
-
-  doMath.Sub(50, 35);
-  cout << "Total: " << doMath.getTotal() << endl;
+  Vehicle C("Chevy", "Cruze", "white", 2011);
 }
 ```
