@@ -1,4 +1,76 @@
-# Definition
+## Definition
 - In OOP, friend is used in two different ways. There is a friend class and a friend function. The use of both require the keyword `friend`.
     - **Friend Class**: A friend class is a class that has access to the private and protected members of another class.
     - **Friend Function**: A friend function is a function defined outside of a class that has access to the private and protected members of that particular class.
+
+## Code Example
+
+```
+#include <iostream>
+
+using namespace std;
+
+class Engine
+{
+  public:
+    Engine()
+    {}
+};
+
+
+class Vehicle
+{
+  private:
+    static int VIN;
+    string make, model, color;
+    int year;
+    Engine* engine;
+
+  public:
+    Vehicle(string mk, string ml, string c, int y)
+    {
+      make = mk;
+      model = ml;
+      color = c;
+      year = y;
+      VIN +=1;
+    }
+
+    int getVIN()
+    {
+      return VIN;
+    }
+
+    void add_engine(Engine* engine_)
+    {
+      engine = engine_;
+    }
+
+    friend void printInfo(Vehicle);    <-------Function Made Friend
+};                                        ^
+                                          |
+int Vehicle::VIN = 0;                     |
+                                          |
+void printInfo(Vehicle v)    <--------Function Definition
+{
+  cout << "Year: " << v.year << endl;
+  cout << "Make: " << v.make << endl;
+  cout << "Model: " << v.model << endl;
+  cout << "Color: " << v.color << endl;
+  cout << "VIN: " << v.VIN << endl << endl;
+}
+
+
+int main()
+{
+  Vehicle F("Ford", "F-100", "green", 1969);
+  Engine* F1;
+  F.add_engine(F1);
+  printInfo(F);
+
+  Vehicle C("Chevy", "Cruze", "white", 2011);
+  Engine* C1;
+  C.add_engine(C1);
+  printInfo(C);
+}
+```
