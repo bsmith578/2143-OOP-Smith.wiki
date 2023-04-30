@@ -1,5 +1,5 @@
 ## Definition
-- A class variable, also called a static member variable, is a variable that is shared with each object in a class. This means that each object created from a class has access to that variable instead of each each object having its own copy of the variable.
+- A class variable, also called a [static](https://github.com/bsmith578/2143-OOP-Smith/wiki/Static) member variable, is a variable that is shared with each object in a class. This means that each object created from a class has access to that variable instead of each each object having its own copy of the variable.
 
 ## Code Example
 
