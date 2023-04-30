@@ -74,3 +74,5 @@ int main()
   printInfo(C);
 }
 ```
+
+- In this code we have we have a class `Vehicle` that contains private data members `make`, `model`, `color`, `year`, and `VIN`. Once outside of the class, these data members are not accessible. To make these available to show, a `printInfo` function is defined below the class and the function is made a friend within the class allowing us to print values stored in these data members.
