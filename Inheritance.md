@@ -1,5 +1,5 @@
 ## Definition
-- Inheritance allows for another class (the sub class) to be created from the existing class (the base class).
+- Inheritance allows for another class (the sub class) to be created from the existing class (the base class). The sub class will inherit the member variables and methods from the base class and it can add extra functionality for other specific types.
 
 ## Code Example
 
@@ -31,3 +31,5 @@ class SUV: public Vehicle
     }
 };
 ```
+
+- In the example provided here we have a class called `Vehicle` that serves as the base class. We also have two other classes `Truck` and `SUV` that inherit from `Vehicle`. Inheritance is used here because a Truck and an SUV are specialty types of Vehicles. The two sub classes have access to any members of the `Vehicle` class since they inherit from it.
