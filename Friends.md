@@ -71,9 +71,13 @@ class Dealership
 int main()
 {
   Vehicle F("Ford", "F-100", "green", 1969);
+  D.set_price(F);
+  cout << D.get_price() << endl;
   printInfo(F);
 
   Vehicle C("Chevy", "Cruze", "white", 2011);
+  D.set_price(C);
+  cout << D.get_price() << endl;
   printInfo(C);
 }
 ```
