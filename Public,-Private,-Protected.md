@@ -1,5 +1,8 @@
 ## Definition
-- 
+- Public, Private, and Protected are keywords known as access specifiers. These keywords are used in classes to limit the accessibility of data and methods within the class.
+    - **Public**: allows variables and methods to be accessed or used outside of the class definition
+    - **Private**: variables and methods cannot be accessed or used outside of the class
+    - **Protected**: variables and methods are only accessible to the class itself, friends of the class, or a sub class inheriting from the base class.
 
 ## Code Example
 
@@ -8,41 +11,31 @@
 
 using namespace std;
 
-class Math
+class Vehicle
 {
   private:
-    int total;
+    static int VIN;
+    string make, model, color;
+    int year;
 
   public:
-    Math(int x = 0)
+    Vehicle(string mk, string ml, string c, int y)
     {
-      total = x;
-    }
-
-    void Add(int a, int b)
-    {
-      total = a + b;
-    }
-
-    void Sub(int a, int b)
-    {
-      total = a - b;
-    }
-
-    int getTotal()
-    {
-      return total;
+      make = mk;
+      model = ml;
+      color = c;
+      year = y;
+      VIN +=1;
     }
 };
 
+int Vehicle::VIN = 0;
+
+
 int main()
 {
-  Math doMath;
+  Vehicle F("Ford", "F-100", "green", 1969);
 
-  doMath.Add(10, 20);
-  cout << "Total: " << doMath.getTotal() << endl;
-
-  doMath.Sub(50, 35);
-  cout << "Total: " << doMath.getTotal() << endl;
+  Vehicle C("Chevy", "Cruze", "white", 2011);
 }
 ```
