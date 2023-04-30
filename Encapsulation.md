@@ -1,5 +1,5 @@
 ## Definition
-- 
+- Encapsulation is the grouping of data and methods together that are necessary to perform the desired task on certain data. Classes are the most common example of encapsulation.
 
 ## Code Example
 
@@ -8,41 +8,40 @@
 
 using namespace std;
 
-class Math
+class Vehicle
 {
   private:
-    int total;
+    static int VIN;
+    string make, model, color;
+    int year;
 
   public:
-    Math(int x = 0)
+    Vehicle(string mk, string ml, string c, int y)
     {
-      total = x;
+      make = mk;
+      model = ml;
+      color = c;
+      year = y;
+      VIN +=1;
     }
 
-    void Add(int a, int b)
+    int getVIN()
     {
-      total = a + b;
-    }
-
-    void Sub(int a, int b)
-    {
-      total = a - b;
-    }
-
-    int getTotal()
-    {
-      return total;
+      return VIN;
     }
 };
 
+int Vehicle::VIN = 0;
+
+
 int main()
 {
-  Math doMath;
+  Vehicle F("Ford", "F-100", "green", 1969);
+  cout << F.getVIN() << endl;
 
-  doMath.Add(10, 20);
-  cout << "Total: " << doMath.getTotal() << endl;
-
-  doMath.Sub(50, 35);
-  cout << "Total: " << doMath.getTotal() << endl;
+  Vehicle C("Chevy", "Cruze", "white", 2011);
+  cout << C.getVIN() << endl;
 }
 ```
+
+- Here we have the class `Vehicle`. Within the class there are member variables and member functions that are specific only to `Vehicle`. All variables and members are grouped together so they can only perform their designated tasks on instances of a vehicle and they cannot be used to perform tasks on other objects outside of the class.
