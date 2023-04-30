@@ -83,3 +83,5 @@ int main()
 ```
 
 - In this code we have we have a class `Vehicle` that contains private data members `make`, `model`, `color`, `year`, and `VIN`. Once outside of the class, these data members are not accessible. To make these available to show, a `printInfo` function is defined below the class and the function is made a friend within the class allowing us to print values stored in these data members.
+
+- We also have a friend class `Dealership`. Above the `Vehicle` class we tell the compiler that there will be a class called `Dealership` that will be defined and implemented at a later time. Inside the `Vehicle` class we friend the `Dealership` class which grants it access to `Vehicle's` private data. We later define `Dealership` where it uses `Vehicle's` private year variable to determine the price of a vehicle.
