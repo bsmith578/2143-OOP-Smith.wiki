@@ -27,6 +27,11 @@ class Vehicle
       year = y;
       VIN +=1;
     }
+
+    int getVIN()
+    {
+      return VIN;
+    }
 };
 
 int Vehicle::VIN = 0;
@@ -39,3 +44,5 @@ int main()
   Vehicle C("Chevy", "Cruze", "white", 2011);
 }
 ```
+
+- this class contains private data members `VIN`, `make`, `model`, `color`, and `year`. 
