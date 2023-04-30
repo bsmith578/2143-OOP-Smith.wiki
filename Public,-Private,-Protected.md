@@ -45,4 +45,4 @@ int main()
 }
 ```
 
-- this class contains private data members `VIN`, `make`, `model`, `color`, and `year`. 
+- This class contains private member variables: `VIN`, `make`, `model`, `color`, and `year`. These variables are only accessible to the methods in the class. It also contains a public constructor, `Vehicle`, and a public method, `getVIN`. These can be used outside of the class to create an instance of a vehicle and to get the VIN of that vehicle.
