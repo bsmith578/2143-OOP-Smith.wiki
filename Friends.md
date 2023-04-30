@@ -10,11 +10,11 @@
 
 using namespace std;
 
-class Dealership;
+class Dealership;    <----Lets the compiler know the class will be defined later
 
 class Vehicle
 {
-  friend class Dealership;
+  friend class Dealership;    <----Dealership is friend of Vehicle and has access to Vehicle's private data
 
   private:
     static int VIN;
@@ -51,7 +51,7 @@ void printInfo(Vehicle v)    <--------Function Definition
   cout << "VIN: " << v.VIN << endl << endl;
 }
 
-class Dealership
+class Dealership    <----Dealership class is defined and implemented
 {
   private:
     int price;
