@@ -1,5 +1,5 @@
 ## Definition
-- 
+- A method is a function defined within a class that has access to the class member variables and can perform the necessary operations on the data within the class.
 
 ## Code Example
 
@@ -46,3 +46,5 @@ int main()
   cout << "Total: " << doMath.getTotal() << endl;
 }
 ```
+
+- This class example contains 3 methods: `Add`, `Sub`, and `getTotal`. Each method contains different coding to do the required calculations. `Add` will add two numbers and set `total` equal to the value. `Sub` will subtract two numbers and set `total` equal to the value. `getTotal` will get the total of one of the operations and return it so it can be printed or used elsewhere.
