@@ -10,16 +10,12 @@
 
 using namespace std;
 
-class Engine
-{
-  public:
-    Engine()
-    {}
-};
-
+class Dealership;
 
 class Vehicle
 {
+  friend class Dealership;
+
   private:
     static int VIN;
     string make, model, color;
@@ -41,11 +37,6 @@ class Vehicle
       return VIN;
     }
 
-    void add_engine(Engine* engine_)
-    {
-      engine = engine_;
-    }
-
     friend void printInfo(Vehicle);    <-------Function Made Friend
 };                                        ^
                                           |
@@ -60,17 +51,29 @@ void printInfo(Vehicle v)    <--------Function Definition
   cout << "VIN: " << v.VIN << endl << endl;
 }
 
+class Dealership
+{
+  private:
+    int price;
+
+  public:
+    void set_price(Vehicle v)
+    {
+      if(v.year > 2010)
+        price = 25000;
+
+      else
+        price = 10000;
+    }
+};
+
 
 int main()
 {
   Vehicle F("Ford", "F-100", "green", 1969);
-  Engine* F1;
-  F.add_engine(F1);
   printInfo(F);
 
   Vehicle C("Chevy", "Cruze", "white", 2011);
-  Engine* C1;
-  C.add_engine(C1);
   printInfo(C);
 }
 ```
