@@ -1,5 +1,5 @@
 ## Definition
-- An instance variable is a variable name given to an object when an "instance" of a class is created.
+- An instance variable is a variable name given to an object when an `instance` of a class is created.
 
 ## Code Example
 
