@@ -24,11 +24,6 @@ class Vehicle
       year = y;
       VIN +=1;
     }
-
-    int getVIN()
-    {
-      return VIN;
-    }
 };
 
 int Vehicle::VIN = 0;
