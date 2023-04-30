@@ -46,7 +46,7 @@ class Vehicle
       engine = engine_;
     }
 
-    <mark>friend</mark> void printInfo(Vehicle);    <-------Function Made Friend
+    friend void printInfo(Vehicle);    <-------Function Made Friend
 };                                        ^
                                           |
 int Vehicle::VIN = 0;                     |
