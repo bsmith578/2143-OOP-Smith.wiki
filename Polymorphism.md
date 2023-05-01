@@ -43,4 +43,15 @@ class Truck : public Vehicle
       cout << "This is a truck" << endl;
     }
 };
+
+int main()
+{
+  Vehicle V;
+  V.typeOf();
+    //output will be "This is a basic vehicle"
+
+  Truck T;
+  T.typeOf();
+    //output will be "This is a truck"
+}
 ```
