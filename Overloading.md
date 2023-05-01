@@ -20,7 +20,7 @@ double add(double a, double b)
 ```
 
 - Operator Overloading:
-    - In the example code below, the minus sign (-) is overloaded to subtract a certain number of letters from the end of a string. In main we created an instance of a `Word` called `w` with the string value `Hello`. When it is printed the first time it displays `"Hello"`. We then subtract two from `w`, meaning remove the last two letters, and print it which then displays `"Hel"`.
+    - In the example code below, the minus sign (-) is overloaded to subtract a certain number of letters from the end of a string. In main we created an instance of a `Word` called `w` with the string value `Hello`. When it is printed the first time it displays `"Hello"`. We then subtract two from `w`, meaning remove the last two letters, and print it which then displays `"Hel"`. Operator Overloading is also an example of `compile-time polymorphism`.
 ```
 #include <iostream>
 #include <string>
