@@ -1,2 +1,19 @@
-# Definition
+## Definition
 - In OOP, polymorphism means we can take something like a function or an operator and change its usage based on how we need it to run.
+    - One type is `Compile-Time Polymorphism` which is used when we have function overloading and operator overloading.
+    - Another is `Runtime Polymorphism` which is used with inheritance when we have function overriding or virtual functions.
+
+## Code Examples
+- **Compile-Time Polymorphism**: Function overloading example
+    - Function overloading is when there are multiple functions with the same name but they take different parameters. In this example we have 2 functions named `add`: one takes two integers and one takes 2 doubles. The correct function will be called during compile time depending on the parameters passed in by the user.
+```
+int add(int a, int b)
+{
+  return a + b;
+}
+
+double add(double a, double b)
+{
+  return a + b;
+}
+```
