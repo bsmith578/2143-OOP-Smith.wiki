@@ -5,7 +5,7 @@
 
 ## Code Examples
 - **Compile-Time Polymorphism**: Function overloading example
-    - Function overloading is when there are multiple functions with the same name but they take different parameters. In this example we have 2 functions named `add`: one takes two integers and one takes 2 doubles. The correct function will be called during compile time depending on the parameters passed in by the user.
+    - Function overloading is when there are multiple functions with the same name but they take different parameters. In this example we have 2 functions named `add`: one takes two integers and one takes two doubles. The correct function will be called during compile time depending on the parameters passed in by the user.
 ```
 int add(int a, int b)
 {
