@@ -6,7 +6,7 @@
 
 ## Code Example
 - Function Overloading:
-    - 
+    - In this example we have 2 functions named `add`: one takes two integers and one takes two doubles. Depending on the parameters passed in by the user, the correct function will be called during compile time which is known as [`compile-time polymorphism`]().
 ```
 int add(int a, int b)
 {
