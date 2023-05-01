@@ -18,3 +18,21 @@ double add(double a, double b)
   return a + b;
 }
 ```
+
+- Operator Overloading:
+    -
+```
+class Words
+{
+  private:
+    string word;
+
+  public:
+    Word(string a = "")
+    {
+      word = a;
+    }
+
+    void operator -()
+};
+```
