@@ -22,17 +22,41 @@ double add(double a, double b)
 - Operator Overloading:
     -
 ```
-class Words
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+class Word
 {
   private:
     string word;
 
   public:
-    Word(string a = "")
+    Word(string w)
     {
-      word = a;
+      word = w;
     }
 
-    void operator -()
+    void operator-(int x)
+    {
+      word = word.substr(0, (word.length() - x));
+    }
+
+    void print()
+    {
+      cout << word << endl;
+    }
 };
+
+int main()
+{
+  Word w("Hello");
+
+  w.print();
+
+  w - 2;
+
+  w.print();
+}
 ```
