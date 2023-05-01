@@ -19,7 +19,7 @@ double add(double a, double b)
 ```
 
 - **Runtime Polymorphism**: Function overriding example
-    - Function overriding is used in inheritance when a `base class` and `sub class` have a function with the same name and same parameters. In the example below we have classes `Vehicle` and `Truck`. `Truck` inherits from `Vehicle` and each class has a function named `typeOf()`. Depending on which instance of either class is made, the program will call the correct function during runtime. Also note that with the use of function overriding we have to use the keyword [`virtual`]() in the base class.
+    - Function overriding is used in inheritance when a `base class` and `sub class` have a function with the same name and same parameters. In the example below we have classes `Vehicle` and `Truck`. `Truck` inherits from `Vehicle` and each class has a function named `typeOf()`. Depending on which instance of either class is made, the program will call the correct function during runtime. Also note that with the use of function overriding we have to use the keyword [`virtual`](https://github.com/bsmith578/2143-OOP-Smith/wiki/Virtual) in the base class.
 
 ```
 #include <iostream>
