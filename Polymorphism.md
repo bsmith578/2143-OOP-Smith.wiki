@@ -17,3 +17,10 @@ double add(double a, double b)
   return a + b;
 }
 ```
+
+- **Runtime Polymorphism**: Function overriding example
+    - Function overriding is used in inheritance when a `base class` and `sub class` have a function with the same name and same parameters. 
+
+```
+
+```
